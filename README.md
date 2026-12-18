@@ -36,3 +36,15 @@ Edit the HTML directly. To regenerate all ten lessons or the index from the arch
 ## Handoff documents (from the previous version)
 
 `00_evaluation_brief.md` · `01_content_blueprint.md` · `02_learning_design_spec.md` · `03_manuscript.md` · `04_visual_spec.md` · `06_review_findings.md`. These describe the earlier professional-audience design. The current design and decisions are in `../ID_Studio/projects/cmmc-workshop-template-fit/`.
+
+## About this repository
+
+Part of the [Teaching Library](https://jjirik77.github.io/), a collection of open course sites for faculty and students in cybersecurity and AI.
+
+## Trademarks
+
+CMMC is a U.S. Department of Defense program. This workshop is not affiliated with or endorsed by the Department of Defense or The Cyber AB.
+
+## License
+
+Course content is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). Educators may copy and adapt it for non-commercial teaching, provided they credit Jiri Jirik, link to the license, and share adaptations under the same license. See [LICENSE](LICENSE).
